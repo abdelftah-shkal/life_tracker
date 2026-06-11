@@ -1,0 +1,6 @@
+__MACOSX/
+*.log
+dashboard.html
+.hint_log
+._x9z.so
+.DS_Store
